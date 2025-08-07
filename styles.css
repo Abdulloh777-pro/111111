@@ -1,0 +1,267 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f8f8f8;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: gray;
+    color: white;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+.hero {
+    background-image: url(./img/bakraund.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    background: linear-gradient(white) url(./img/bakraund.jpg);
+    text-align: center;
+    justify-content: center;
+    padding: 50px 20px;
+    background-color: #f4f4f4;
+}
+.hero h1 {
+    margin: 0;
+    font-size: 36px;
+}
+.hero p {
+    font-size: 18px;
+    color: #666;
+}
+.search-box {
+    margin-top: 20px;
+}
+.search-box input {
+    padding: 10px;
+    font-size: 16px;
+    width: 300px;
+    max-width: 80%;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.search-box button {
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    background-color: #271010;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.recent-posts {
+    padding: 50px 20px;
+    text-align: center;
+}
+.recent-posts h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+.posts {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.post {
+    margin: 10px;
+    width: 400px;
+    background: white;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow:black;
+}
+.post img {
+    width: 100%;
+    border-radius: 5px;
+    transition: transform 10s ease-in-out;
+    overflow: hidden;
+}
+.post:hover{
+    transform: scale(1.1); 
+    box-shadow: black;
+}
+.post p {
+    font-size: 16px;
+    color: gray;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: gray;
+    color: white;
+    margin-top: 50px;
+}
+  .container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+  }
+  h1 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+  }
+  .h16 {
+    text-align: center;
+    color: rgb(44, 64, 65);
+    margin-bottom: 40px;
+    font-size: 14px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+  .card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+  }
+  .card img {
+    width: 100%;
+    display: block;
+  }
+  .card-content {
+    padding: 20px;
+  }
+  .date {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 10px;
+  }
+  .card-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #003366;
+    margin-bottom: 10px;
+  }
+  .h11{
+    color: rgb(44, 64, 65);
+    font-size: 80px; 
+    font-weight: bold;
+    text-align: center;
+    margin: 0;
+  }
+  .card-text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+  }
+  .read-more {
+    background: #000;
+    color: #fff;
+    padding: 8px 14px;
+    font-size: 13px;
+    text-decoration: none;
+    border-radius: 4px;
+  }
+  .read-more:hover {
+    background: #444;
+  }
+  @media (max-width: 768px) {
+    header {
+        flex-direction: column; /* Ustun ko'rinishida joylashuv */
+        align-items: flex-start; /* Chapga tekislash */
+        padding: 10px; /* Kichikroq padding */
+    }
+
+    header nav ul {
+        flex-direction: row; /* Qator ko'rinishida joylashuv */
+        width: auto; /* Avtomatik kenglik */
+        padding: 0; /* Paddingni olib tashlash */
+        margin-top: 10px; /* Yuqoridan biroz joy */
+    }
+
+    header nav ul li {
+        margin: 0 10px; /* Chap va o'ngdan joy */
+    }
+
+    header nav ul li a {
+        font-size: 14px; /* Kichikroq shrift */
+    }
+
+    .hero h1 {
+        font-size: 24px; /* Kichikroq sarlavha */
+    }
+
+    .hero p {
+        font-size: 14px; /* Kichikroq matn */
+    }
+
+    .search-box input {
+        width: 100%; /* To'liq kenglik */
+    }
+
+    .post {
+        width: 100%; /* To'liq kenglik */
+    }
+
+    .h11 {
+        font-size: 24px; /* Kichikroq sarlavha */
+    }
+
+    .posts {
+        grid-template-columns: 1fr; /* 1 ta ustun */
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 5px; /* Yanada kichikroq padding */
+    }
+
+    header .logo {
+        font-size: 18px; /* Kichikroq logo */
+    }
+
+    header nav ul li a {
+        font-size: 12px; /* Yanada kichikroq shrift */
+        padding: 5px; /* Kichikroq padding */
+    }
+
+    .hero h1 {
+        font-size: 20px; /* Yanada kichikroq sarlavha */
+    }
+
+    .hero p {
+        font-size: 12px; /* Yanada kichikroq matn */
+    }
+
+    .card-title {
+        font-size: 16px; /* Kichikroq sarlavha */
+    }
+
+    .card-text {
+        font-size: 12px; /* Kichikroq matn */
+    }
+
+    .read-more {
+        font-size: 11px; /* Kichikroq tugma */
+        padding: 6px 10px; /* Kichikroq padding */
+    }
+}
